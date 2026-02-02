@@ -1,0 +1,56 @@
+body {
+  background-color: pink;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.name {
+  color: red;
+  font-size: 22px;
+}
+
+h1 {
+  color: darkred;
+}
+
+.buttons {
+  margin-top: 40px;
+}
+
+button {
+  font-size: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.yes {
+  background-color: red;
+  color: white;
+}
+
+.no {
+  background-color: white;
+  color: red;
+  position: absolute;
+}
+.doodles {
+  position: fixed;
+  top: 10px;
+  left: 0;
+  width: 100%;
+  font-size: 30px;
+  text-align: center;
+  animation: float 3s infinite alternate;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(15px);
+  }
+}
